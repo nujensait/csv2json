@@ -33,6 +33,11 @@ class JsonFormatter implements FormatterInterface
      */
     public function format(array $data): string
     {
+        // Если массив пустой, возвращаем пустой объект JSON
+        if (empty($data)) {
+            return '{}';
+        }
+        
         // Используем встроенные функции PHP для кодирования в JSON с форматированием
         return json_encode($data, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE);
     }

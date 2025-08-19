@@ -1,0 +1,24 @@
+{
+    "name": "mishaikon/mega-group",
+    "description": "Конвертация CSV в древовидный JSON",
+    "type": "project",
+    "require": {
+        "php": ">=7.4"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "MegaGroup\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "MegaGroup\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    }
+}
